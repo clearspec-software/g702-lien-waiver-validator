@@ -1,0 +1,44 @@
+{
+  "name": "g702-lien-waiver-validator",
+  "version": "1.0.0",
+  "description": "Zero-dependency validator for 12-state US statutory construction lien waivers and AIA G702/G703 integer-cent retainage balancing (ESM, Node 18+ & Browser).",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./states": "./src/states.mjs",
+    "./waiver": "./src/waiver-validator.mjs",
+    "./g702": "./src/g702-validator.mjs"
+  },
+  "bin": {
+    "g702-check": "./bin/g702-check.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "lien-waiver",
+    "aia-g702",
+    "g703",
+    "construction-billing",
+    "schedule-of-values",
+    "retainage",
+    "subcontractor",
+    "california-civil-code-8132",
+    "texas-property-code",
+    "pay-application"
+  ],
+  "author": "ClearSpec Software <support@payappsync.com>",
+  "license": "MIT",
+  "homepage": "https://payappsync.com",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {}
+}
